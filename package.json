@@ -33,7 +33,7 @@
     "skalex": "4.0.0-alpha.2"
   },
   "devDependencies": {
-    "@burdenoff/toolchain": "2026.1226.2",
+    "@burdenoff/toolchain": "2026.1230.1",
     "@types/bun": "^1.5.0",
     "@vibecontrols/vibe-plugin-storage": "2026.601.1",
     "knip": "^6.49.0",
